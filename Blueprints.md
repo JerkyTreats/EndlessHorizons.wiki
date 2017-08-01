@@ -2,7 +2,11 @@ Found in `/Assets/Game/Ships/Blueprints`.
 
 See the [Design notes](https://github.com/JerkyTreats/EndlessHorizons/issues/9) for a detailed look into how I approached this feature.
 
-[Currently under active development](https://github.com/JerkyTreats/EndlessHorizons/issues/11) 
+**Currently under active development**
+
+- Blueprint Backend (DONE)
+- Blueprint Frontend (UI) (ACTIVE)
+- Integration
 
 A ship blueprint is the representation of all the components of a Ship. As you drop a floor tile onto the grid, it is added to the active Blueprint. 
 
